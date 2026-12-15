@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="244" viewBox="0 0 1120 244">
+<title>Robin Miah · Cybersecurity · Berlin</title>
+<defs>
+<linearGradient id="sky"><stop stop-color="#0b1628"/><stop offset="1" stop-color="#123644"/></linearGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#84d7d2" opacity=".3"/></pattern>
+</defs>
+<rect width="1120" height="244" rx="18" fill="url(#sky)"/>
+<rect x="565" width="555" height="244" fill="url(#grid)"/>
+<g fill="none" stroke="#52cbbf" stroke-width="2">
+<path opacity=".5" d="M578 187h87l52-52h70l27 27h148l46-46h112M701 68h74l28 28h158l48-48h111M727 224l42-42h202l43-43h106"/>
+<path d="M619 110h66l39-39h21m189 47h38l43-43h105M794 208h165l35-35h126"/>
+<g fill="#0c2536"><circle cx="619" cy="110" r="5"/><circle cx="745" cy="71" r="5"/><circle cx="701" cy="68" r="5"/><circle cx="665" cy="187" r="5"/><circle cx="794" cy="208" r="5"/><circle cx="787" cy="135" r="5"/><circle cx="1008" cy="116" r="5"/><circle cx="961" cy="96" r="5"/><circle cx="994" cy="173" r="5"/></g></g>
+<g fill="#0c2032" stroke="#9fe7df" stroke-width="2" stroke-linejoin="round">
+<path d="M873 219l7-136h6l7 136M883 72V21m-3 49V44h6v26"/>
+<circle cx="883" cy="83" r="19"/><path d="M865 78h36m-36 9h36m-32 6h28"/>
+<path d="M603 244v-26h104v-22h34v22h32v-54h30v54h21v-18h37v18h49v-39h28v39h43v-19h63v19h76v26" stroke="#4a8d9a"/>
+</g>
+<g fill="#ffb965"><circle cx="883" cy="21" r="4"/><circle cx="1015" cy="75" r="6"/><circle cx="52" cy="50" r="6"/></g>
+<text x="72" y="57" fill="#80dfd3" font-family="monospace" font-size="21" letter-spacing="3">BERLIN / DE</text>
+<text x="43" y="139" fill="#f7fafc" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="78" letter-spacing="-3">Robin Miah</text>
+<text x="48" y="193" fill="#cae2ee" font-family="Arial, Helvetica, sans-serif" font-size="30">Cybersecurity · Linux · Network monitoring</text>
+</svg>
